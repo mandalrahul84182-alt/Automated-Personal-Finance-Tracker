@@ -1,1 +1,2 @@
 # Automated-Personal-Finance-Tracker
+My project is an Automated Personal Finance Tracker developed in Microsoft Excel. It records personal transactions, automatically classifies them into categories using lookup logic, calculates net financial impact, summarizes monthly income and expenses, and displays the results through a dashboard. It also includes a savings goal tracker that monitors progress toward future financial targets.
